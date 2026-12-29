@@ -1,0 +1,340 @@
+{
+  "frames": {
+    "Death_000": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 440,
+        "h": 289
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 177,
+        "y": 41,
+        "w": 440,
+        "h": 289
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Death_001": {
+      "frame": {
+        "x": 444,
+        "y": 2,
+        "w": 292,
+        "h": 295
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 203,
+        "y": 35,
+        "w": 292,
+        "h": 295
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Death_002": {
+      "frame": {
+        "x": 738,
+        "y": 2,
+        "w": 280,
+        "h": 315
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 170,
+        "y": 15,
+        "w": 280,
+        "h": 315
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Death_003": {
+      "frame": {
+        "x": 2,
+        "y": 319,
+        "w": 272,
+        "h": 313
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 180,
+        "y": 17,
+        "w": 272,
+        "h": 313
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Death_004": {
+      "frame": {
+        "x": 276,
+        "y": 319,
+        "w": 285,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 188,
+        "y": 39,
+        "w": 285,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Death_005": {
+      "frame": {
+        "x": 563,
+        "y": 319,
+        "w": 326,
+        "h": 274
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 195,
+        "y": 56,
+        "w": 326,
+        "h": 274
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Death_006": {
+      "frame": {
+        "x": 2,
+        "y": 634,
+        "w": 314,
+        "h": 235
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 210,
+        "y": 95,
+        "w": 314,
+        "h": 235
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Death_007": {
+      "frame": {
+        "x": 318,
+        "y": 634,
+        "w": 327,
+        "h": 246
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 186,
+        "y": 92,
+        "w": 327,
+        "h": 246
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Death_008": {
+      "frame": {
+        "x": 647,
+        "y": 634,
+        "w": 327,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 177,
+        "y": 91,
+        "w": 327,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Death_009": {
+      "frame": {
+        "x": 2,
+        "y": 886,
+        "w": 327,
+        "h": 196
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 176,
+        "y": 149,
+        "w": 327,
+        "h": 196
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Death_010": {
+      "frame": {
+        "x": 331,
+        "y": 886,
+        "w": 365,
+        "h": 178
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 137,
+        "y": 170,
+        "w": 365,
+        "h": 178
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Death_011": {
+      "frame": {
+        "x": 698,
+        "y": 886,
+        "w": 342,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 160,
+        "y": 172,
+        "w": 342,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    }
+  },
+  "animations": {
+    "Death": [
+      "Death_000",
+      "Death_001",
+      "Death_002",
+      "Death_003",
+      "Death_004",
+      "Death_005",
+      "Death_006",
+      "Death_007",
+      "Death_008",
+      "Death_009",
+      "Death_010",
+      "Death_011"
+    ]
+  },
+  "meta": {
+    "app": "animation_tool/sprite_sheet_exporter.py",
+    "version": "1.1",
+    "image": "MossGoblin_Death_sheet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1044,
+      "h": 1084
+    },
+    "scale": "1",
+    "fps": 8.0,
+    "loop": false,
+    "pivot_px": [
+      321.0,
+      328.0
+    ],
+    "sfx": "MossGoblin_Death.ogg",
+    "sfx_offset_ms": 0.0,
+    "related_multi_packs": []
+  }
+}

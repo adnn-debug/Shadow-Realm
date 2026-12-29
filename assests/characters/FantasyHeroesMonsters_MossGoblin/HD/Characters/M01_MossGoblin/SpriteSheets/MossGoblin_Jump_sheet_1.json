@@ -1,0 +1,117 @@
+{
+  "frames": {
+    "Jump_009": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 706,
+        "h": 443
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 354,
+        "y": 214,
+        "w": 706,
+        "h": 443
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 83
+    },
+    "Jump_010": {
+      "frame": {
+        "x": 710,
+        "y": 2,
+        "w": 696,
+        "h": 495
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 354,
+        "y": 162,
+        "w": 696,
+        "h": 495
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 83
+    },
+    "Jump_011": {
+      "frame": {
+        "x": 2,
+        "y": 499,
+        "w": 674,
+        "h": 561
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 356,
+        "y": 96,
+        "w": 674,
+        "h": 561
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 83
+    }
+  },
+  "animations": {
+    "Jump": [
+      "Jump_000",
+      "Jump_001",
+      "Jump_002",
+      "Jump_003",
+      "Jump_004",
+      "Jump_005",
+      "Jump_006",
+      "Jump_007",
+      "Jump_008",
+      "Jump_009",
+      "Jump_010",
+      "Jump_011"
+    ]
+  },
+  "meta": {
+    "app": "animation_tool/sprite_sheet_exporter.py",
+    "version": "1.1",
+    "image": "MossGoblin_Jump_sheet_1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1408,
+      "h": 1064
+    },
+    "scale": "1",
+    "fps": 12.0,
+    "loop": false,
+    "pivot_px": [
+      648.0,
+      655.99
+    ],
+    "sfx": "MossGoblin_Jump.ogg",
+    "sfx_offset_ms": 0.0,
+    "related_multi_packs": [
+      "MossGoblin_Jump_sheet.json"
+    ]
+  }
+}

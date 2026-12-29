@@ -1,0 +1,132 @@
+{
+  "frames": {
+    "Hurt_000": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 333,
+        "h": 289
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 41,
+        "w": 333,
+        "h": 289
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Hurt_001": {
+      "frame": {
+        "x": 337,
+        "y": 2,
+        "w": 305,
+        "h": 290
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 180,
+        "y": 40,
+        "w": 305,
+        "h": 290
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Hurt_002": {
+      "frame": {
+        "x": 2,
+        "y": 294,
+        "w": 341,
+        "h": 273
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 139,
+        "y": 57,
+        "w": 341,
+        "h": 273
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Hurt_003": {
+      "frame": {
+        "x": 2,
+        "y": 569,
+        "w": 351,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 128,
+        "y": 59,
+        "w": 351,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    }
+  },
+  "animations": {
+    "Hurt": [
+      "Hurt_000",
+      "Hurt_001",
+      "Hurt_002",
+      "Hurt_003"
+    ]
+  },
+  "meta": {
+    "app": "animation_tool/sprite_sheet_exporter.py",
+    "version": "1.1",
+    "image": "MossGoblin_Hurt_sheet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 644,
+      "h": 844
+    },
+    "scale": "1",
+    "fps": 8.0,
+    "loop": false,
+    "pivot_px": [
+      321.0,
+      328.0
+    ],
+    "sfx": "MossGoblin_Hurt.ogg",
+    "sfx_offset_ms": 0.0,
+    "related_multi_packs": []
+  }
+}

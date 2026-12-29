@@ -1,0 +1,88 @@
+{
+  "frames": {
+    "Run_006": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 618,
+        "h": 544
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 436,
+        "y": 128,
+        "w": 618,
+        "h": 544
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 78
+    },
+    "Run_007": {
+      "frame": {
+        "x": 622,
+        "y": 2,
+        "w": 678,
+        "h": 554
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 360,
+        "y": 106,
+        "w": 678,
+        "h": 554
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 78
+    }
+  },
+  "animations": {
+    "Run": [
+      "Run_000",
+      "Run_001",
+      "Run_002",
+      "Run_003",
+      "Run_004",
+      "Run_005",
+      "Run_006",
+      "Run_007"
+    ]
+  },
+  "meta": {
+    "app": "animation_tool/sprite_sheet_exporter.py",
+    "version": "1.1",
+    "image": "MossGoblin_Run_sheet_1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1304,
+      "h": 560
+    },
+    "scale": "1",
+    "fps": 12.8,
+    "loop": true,
+    "pivot_px": [
+      648.0,
+      655.99
+    ],
+    "sfx": "MossGoblin_Run.ogg",
+    "sfx_offset_ms": 0.0,
+    "related_multi_packs": [
+      "MossGoblin_Run_sheet.json"
+    ]
+  }
+}

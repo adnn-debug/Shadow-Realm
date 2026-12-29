@@ -1,0 +1,197 @@
+{
+  "frames": {
+    "Special_007": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 838,
+        "h": 542
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 364,
+        "y": 30,
+        "w": 838,
+        "h": 542
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 94
+    },
+    "Special_008": {
+      "frame": {
+        "x": 842,
+        "y": 2,
+        "w": 831,
+        "h": 548
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 370,
+        "y": 36,
+        "w": 831,
+        "h": 548
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 94
+    },
+    "Special_009": {
+      "frame": {
+        "x": 2,
+        "y": 552,
+        "w": 801,
+        "h": 562
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 400,
+        "y": 72,
+        "w": 801,
+        "h": 562
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 94
+    },
+    "Special_010": {
+      "frame": {
+        "x": 805,
+        "y": 552,
+        "w": 777,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 426,
+        "y": 144,
+        "w": 777,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 94
+    },
+    "Special_011": {
+      "frame": {
+        "x": 2,
+        "y": 1116,
+        "w": 734,
+        "h": 494
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 360,
+        "y": 162,
+        "w": 734,
+        "h": 494
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 94
+    },
+    "Special_012": {
+      "frame": {
+        "x": 738,
+        "y": 1116,
+        "w": 814,
+        "h": 518
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 258,
+        "y": 138,
+        "w": 814,
+        "h": 518
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 94
+    }
+  },
+  "animations": {
+    "Special": [
+      "Special_000",
+      "Special_001",
+      "Special_002",
+      "Special_003",
+      "Special_004",
+      "Special_005",
+      "Special_006",
+      "Special_007",
+      "Special_008",
+      "Special_009",
+      "Special_010",
+      "Special_011",
+      "Special_012",
+      "Special_013",
+      "Special_014",
+      "Special_015"
+    ]
+  },
+  "meta": {
+    "app": "animation_tool/sprite_sheet_exporter.py",
+    "version": "1.1",
+    "image": "MossGoblin_Special_sheet_1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1676,
+      "h": 1636
+    },
+    "scale": "1",
+    "fps": 10.667,
+    "loop": false,
+    "pivot_px": [
+      648.0,
+      655.99
+    ],
+    "sfx": "MossGoblin_Special.ogg",
+    "sfx_offset_ms": 0.0,
+    "related_multi_packs": [
+      "MossGoblin_Special_sheet.json",
+      "MossGoblin_Special_sheet_2.json"
+    ]
+  }
+}

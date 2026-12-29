@@ -1,0 +1,197 @@
+{
+  "frames": {
+    "Stun_006": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 716,
+        "h": 630
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 356,
+        "y": 16,
+        "w": 716,
+        "h": 630
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 141
+    },
+    "Stun_007": {
+      "frame": {
+        "x": 720,
+        "y": 2,
+        "w": 698,
+        "h": 647
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 372,
+        "y": 13,
+        "w": 698,
+        "h": 647
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 141
+    },
+    "Stun_008": {
+      "frame": {
+        "x": 2,
+        "y": 651,
+        "w": 668,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 394,
+        "y": 18,
+        "w": 668,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 141
+    },
+    "Stun_009": {
+      "frame": {
+        "x": 672,
+        "y": 651,
+        "w": 684,
+        "h": 624
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 388,
+        "y": 34,
+        "w": 684,
+        "h": 624
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 141
+    },
+    "Stun_010": {
+      "frame": {
+        "x": 2,
+        "y": 1293,
+        "w": 708,
+        "h": 606
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 372,
+        "y": 52,
+        "w": 708,
+        "h": 606
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 141
+    },
+    "Stun_011": {
+      "frame": {
+        "x": 712,
+        "y": 1293,
+        "w": 724,
+        "h": 592
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 356,
+        "y": 66,
+        "w": 724,
+        "h": 592
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 141
+    }
+  },
+  "animations": {
+    "Stun": [
+      "Stun_000",
+      "Stun_001",
+      "Stun_002",
+      "Stun_003",
+      "Stun_004",
+      "Stun_005",
+      "Stun_006",
+      "Stun_007",
+      "Stun_008",
+      "Stun_009",
+      "Stun_010",
+      "Stun_011",
+      "Stun_012",
+      "Stun_013",
+      "Stun_014",
+      "Stun_015"
+    ]
+  },
+  "meta": {
+    "app": "animation_tool/sprite_sheet_exporter.py",
+    "version": "1.1",
+    "image": "MossGoblin_Stun_sheet_1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1440,
+      "h": 1904
+    },
+    "scale": "1",
+    "fps": 7.11,
+    "loop": true,
+    "pivot_px": [
+      648.0,
+      655.99
+    ],
+    "sfx": "MossGoblin_Stun.ogg",
+    "sfx_offset_ms": 0.0,
+    "related_multi_packs": [
+      "MossGoblin_Stun_sheet.json",
+      "MossGoblin_Stun_sheet_2.json"
+    ]
+  }
+}

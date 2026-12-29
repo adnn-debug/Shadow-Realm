@@ -1,0 +1,188 @@
+{
+  "frames": {
+    "Run_000": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 680,
+        "h": 540
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 338,
+        "y": 112,
+        "w": 680,
+        "h": 540
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 78
+    },
+    "Run_001": {
+      "frame": {
+        "x": 684,
+        "y": 2,
+        "w": 666,
+        "h": 544
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 362,
+        "y": 112,
+        "w": 666,
+        "h": 544
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 78
+    },
+    "Run_002": {
+      "frame": {
+        "x": 2,
+        "y": 548,
+        "w": 614,
+        "h": 524
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 432,
+        "y": 132,
+        "w": 614,
+        "h": 524
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 78
+    },
+    "Run_003": {
+      "frame": {
+        "x": 618,
+        "y": 548,
+        "w": 670,
+        "h": 546
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 390,
+        "y": 110,
+        "w": 670,
+        "h": 546
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 78
+    },
+    "Run_004": {
+      "frame": {
+        "x": 2,
+        "y": 1096,
+        "w": 720,
+        "h": 544
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 344,
+        "y": 110,
+        "w": 720,
+        "h": 544
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 78
+    },
+    "Run_005": {
+      "frame": {
+        "x": 724,
+        "y": 1096,
+        "w": 662,
+        "h": 552
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 398,
+        "y": 116,
+        "w": 662,
+        "h": 552
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 78
+    }
+  },
+  "animations": {
+    "Run": [
+      "Run_000",
+      "Run_001",
+      "Run_002",
+      "Run_003",
+      "Run_004",
+      "Run_005",
+      "Run_006",
+      "Run_007"
+    ]
+  },
+  "meta": {
+    "app": "animation_tool/sprite_sheet_exporter.py",
+    "version": "1.1",
+    "image": "MossGoblin_Run_sheet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1388,
+      "h": 1652
+    },
+    "scale": "1",
+    "fps": 12.8,
+    "loop": true,
+    "pivot_px": [
+      648.0,
+      655.99
+    ],
+    "sfx": "MossGoblin_Run.ogg",
+    "sfx_offset_ms": 0.0,
+    "related_multi_packs": [
+      "MossGoblin_Run_sheet_1.json"
+    ]
+  }
+}

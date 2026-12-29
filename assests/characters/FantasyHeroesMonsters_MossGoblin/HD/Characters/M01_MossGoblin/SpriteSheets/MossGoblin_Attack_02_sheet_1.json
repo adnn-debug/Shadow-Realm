@@ -1,0 +1,192 @@
+{
+  "frames": {
+    "Attack_02_006": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 898,
+        "h": 495
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 312,
+        "y": 77,
+        "w": 898,
+        "h": 495
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 83
+    },
+    "Attack_02_007": {
+      "frame": {
+        "x": 902,
+        "y": 2,
+        "w": 766,
+        "h": 524
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 406,
+        "y": 118,
+        "w": 766,
+        "h": 524
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 83
+    },
+    "Attack_02_008": {
+      "frame": {
+        "x": 2,
+        "y": 528,
+        "w": 744,
+        "h": 518
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 328,
+        "y": 142,
+        "w": 744,
+        "h": 518
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 83
+    },
+    "Attack_02_009": {
+      "frame": {
+        "x": 748,
+        "y": 528,
+        "w": 728,
+        "h": 524
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 304,
+        "y": 136,
+        "w": 728,
+        "h": 524
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 83
+    },
+    "Attack_02_010": {
+      "frame": {
+        "x": 2,
+        "y": 1054,
+        "w": 692,
+        "h": 562
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 338,
+        "y": 98,
+        "w": 692,
+        "h": 562
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 83
+    },
+    "Attack_02_011": {
+      "frame": {
+        "x": 696,
+        "y": 1054,
+        "w": 659,
+        "h": 580
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 360,
+        "y": 80,
+        "w": 659,
+        "h": 580
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 83
+    }
+  },
+  "animations": {
+    "Attack_02": [
+      "Attack_02_000",
+      "Attack_02_001",
+      "Attack_02_002",
+      "Attack_02_003",
+      "Attack_02_004",
+      "Attack_02_005",
+      "Attack_02_006",
+      "Attack_02_007",
+      "Attack_02_008",
+      "Attack_02_009",
+      "Attack_02_010",
+      "Attack_02_011"
+    ]
+  },
+  "meta": {
+    "app": "animation_tool/sprite_sheet_exporter.py",
+    "version": "1.1",
+    "image": "MossGoblin_Attack_02_sheet_1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1672,
+      "h": 1636
+    },
+    "scale": "1",
+    "fps": 12.0,
+    "loop": false,
+    "pivot_px": [
+      648.0,
+      655.99
+    ],
+    "sfx": "MossGoblin_Attack_02.ogg",
+    "sfx_offset_ms": 0.0,
+    "related_multi_packs": [
+      "MossGoblin_Attack_02_sheet.json"
+    ]
+  }
+}

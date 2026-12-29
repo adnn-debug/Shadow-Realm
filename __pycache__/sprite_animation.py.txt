@@ -1,0 +1,398 @@
+import os
+import pygame
+
+HERO_REF_HEIGHT = 140
+
+
+class SpriteAnimation:
+    """Reusable delta-time sprite animation player."""
+
+    def __init__(self, frames, fps=18.0, loop=False):
+        self.frames = frames or []
+        self.fps = max(1.0, float(fps))
+        self.loop = loop
+        self.current_index = 0
+        self.timer = 0.0
+        self.playing = loop and len(self.frames) > 1
+
+    def start(self):
+        self.current_index = 0
+        self.timer = 0.0
+        self.playing = len(self.frames) > 1
+
+    def stop(self):
+        self.current_index = 0
+        self.timer = 0.0
+        self.playing = False
+
+    def set_frames(self, frames, fps=None, loop=None):
+        if frames is self.frames:
+            return
+        self.frames = frames or []
+        if fps is not None:
+            self.fps = max(1.0, float(fps))
+        if loop is not None:
+            self.loop = loop
+        self.current_index = 0
+        self.timer = 0.0
+        self.playing = len(self.frames) > 1
+
+    def update(self, dt):
+        if not self.playing or len(self.frames) <= 1:
+            self.playing = False
+            return
+
+        self.timer += dt
+        frame_duration = 1.0 / self.fps
+
+        while self.timer >= frame_duration:
+            self.timer -= frame_duration
+            self.current_index += 1
+            if self.current_index >= len(self.frames):
+                if self.loop:
+                    self.current_index = 0
+                else:
+                    self.current_index = 0
+                    self.playing = False
+                    break
+
+    def get_frame(self, facing=1):
+        if not self.frames:
+            return None
+        frame = self.frames[self.current_index]
+        if facing < 0:
+            return pygame.transform.flip(frame, True, False)
+        return frame
+
+
+def resolve_assets_root(base_dir):
+    for name in ("assests", "assets"):
+        candidate = os.path.join(base_dir, name)
+        if os.path.isdir(candidate):
+            return candidate
+    return os.path.join(base_dir, "assests")
+
+
+def scale_pixel_art(surface, size, keep_aspect=False, min_height=None):
+    """Crisp nearest-neighbor scaling; optionally preserves aspect ratio and enforces a minimum height."""
+    target_w, target_h = size
+    if min_height is not None:
+        target_h = max(target_h, int(min_height))
+    if not keep_aspect:
+        return pygame.transform.scale(surface, (target_w, target_h))
+
+    src_w, src_h = surface.get_size()
+    if src_w <= 0 or src_h <= 0:
+        return pygame.transform.scale(surface, (target_w, target_h))
+
+    scale = target_h / float(src_h)
+    new_w = max(1, int(round(src_w * scale)))
+    new_h = max(1, int(round(src_h * scale)))
+    scaled = pygame.transform.scale(surface, (new_w, new_h))
+
+    canvas_w = max(target_w, new_w)
+    canvas = pygame.Surface((canvas_w, new_h), pygame.SRCALPHA)
+    canvas.blit(scaled, ((canvas_w - new_w) // 2, 0))
+    return canvas
+
+
+def load_strip_frames(path, frame_w=128, frame_h=128, num_frames=19, scale_to=(140, 140)):
+    if not os.path.isfile(path):
+        return []
+    try:
+        strip = pygame.image.load(path).convert_alpha()
+    except pygame.error as error:
+        print(f"Could not load strip {path}: {error}")
+        return []
+
+    frames = []
+    sheet_w, sheet_h = strip.get_size()
+    effective_w = frame_w
+    if sheet_w % frame_w != 0 and num_frames > 0 and sheet_w % num_frames == 0:
+        effective_w = sheet_w // num_frames
+    actual_frames = min(num_frames, sheet_w // max(1, effective_w))
+
+    for i in range(actual_frames):
+        rect = pygame.Rect(i * effective_w, 0, effective_w, min(frame_h, sheet_h))
+        frame = pygame.Surface((effective_w, frame_h), pygame.SRCALPHA)
+        frame.blit(strip, (0, 0), rect)
+        if scale_to:
+            frame = scale_pixel_art(frame, scale_to)
+        frames.append(frame)
+
+    return frames
+
+
+def load_row_from_sheet(sheet_path, row_index, frame_w=128, frame_h=128, num_frames=19, scale_to=(140, 140)):
+    if not os.path.isfile(sheet_path):
+        return []
+    try:
+        sheet = pygame.image.load(sheet_path).convert_alpha()
+    except pygame.error as error:
+        print(f"Could not load sheet {sheet_path}: {error}")
+        return []
+
+    sheet_w, sheet_h = sheet.get_size()
+    y = row_index * frame_h
+    if y + frame_h > sheet_h:
+        return []
+
+    frames = []
+    actual_frames = min(num_frames, sheet_w // max(1, frame_w))
+
+    for i in range(actual_frames):
+        rect = pygame.Rect(i * frame_w, y, frame_w, frame_h)
+        frame = pygame.Surface((frame_w, frame_h), pygame.SRCALPHA)
+        frame.blit(sheet, (0, 0), rect)
+        if scale_to:
+            frame = scale_pixel_art(frame, scale_to)
+        frames.append(frame)
+
+    return frames
+
+
+def load_folder_frames(folder_path, scale_to=(115, 115), max_frames=36, keep_aspect=False, min_height=None):
+    if not os.path.isdir(folder_path):
+        return []
+
+    png_files = sorted(
+        f for f in os.listdir(folder_path)
+        if f.lower().endswith(".png")
+    )[:max_frames]
+
+    frames = []
+    for filename in png_files:
+        full_path = os.path.join(folder_path, filename)
+        try:
+            img = pygame.image.load(full_path).convert_alpha()
+            if scale_to:
+                img = scale_pixel_art(img, scale_to, keep_aspect=keep_aspect, min_height=min_height)
+            frames.append(img)
+        except pygame.error as error:
+            print(f"Could not load frame {full_path}: {error}")
+    return frames
+
+
+def load_moss_goblin_animations(base_dir, scale_to=(144, 144)):
+    assets_root = resolve_assets_root(base_dir)
+    candidates = [
+        os.path.join(assets_root, "characters", "FantasyHeroesMonsters_MossGoblin", "HD", "Characters", "M01_MossGoblin", "Frames"),
+        os.path.join(assets_root, "characters", "FantasyHeroesMonsters_MossGoblin", "Mobile", "Characters", "M01_MossGoblin", "Frames"),
+        os.path.join(assets_root, "FantasyHeroesMonsters_MossGoblin", "HD", "Characters", "M01_MossGoblin", "Frames"),
+        os.path.join(assets_root, "FantasyHeroesMonsters_MossGoblin", "Mobile", "Characters", "M01_MossGoblin", "Frames"),
+    ]
+    frames_root = next((p for p in candidates if os.path.isdir(p)), None)
+    if not frames_root:
+        print("Moss Goblin Frames folder not found.")
+        return {}
+
+    subfolders = sorted(
+        d for d in os.listdir(frames_root)
+        if os.path.isdir(os.path.join(frames_root, d))
+    )
+
+    def pick_folder(keywords):
+        for kw in keywords:
+            for folder in subfolders:
+                if kw in folder.lower():
+                    return os.path.join(frames_root, folder)
+        return None
+
+    anim_map = {}
+    mapping = {
+        "walk": ["walk", "run", "move"],
+        "attack": ["attack_01", "attack"],
+        "idle": ["idle"],
+        "hurt": ["hurt", "hit", "damage"],
+    }
+
+    for state, keywords in mapping.items():
+        folder = pick_folder(keywords)
+        if folder:
+            loaded = load_folder_frames(folder, scale_to=scale_to, keep_aspect=True, min_height=HERO_REF_HEIGHT)
+            if loaded:
+                anim_map[state] = loaded
+
+    if anim_map and "walk" not in anim_map:
+        anim_map["walk"] = next(iter(anim_map.values()))
+    if anim_map and "attack" not in anim_map:
+        anim_map["attack"] = anim_map["walk"]
+
+    print("Moss Goblin animations loaded:", list(anim_map.keys()))
+    return anim_map
+
+
+def load_necromancer_animations(base_dir, scale_to=(198, 198)):
+    """Load rows from Necromancer_creativekind-Sheet.png without requiring numpy."""
+    assets_root = resolve_assets_root(base_dir)
+    candidates = [
+        os.path.join(assets_root, "characters", "Necromancer_creativekind-Sheet.png"),
+        os.path.join(base_dir, "Necromancer_creativekind-Sheet.png"),
+    ]
+    sheet_path = next((p for p in candidates if os.path.isfile(p)), None)
+    if not sheet_path:
+        return {}
+
+    try:
+        sheet = pygame.image.load(sheet_path).convert_alpha()
+    except pygame.error as error:
+        print(f"Could not load Necromancer sheet: {error}")
+        return {}
+
+    sheet_w, sheet_h = sheet.get_size()
+    rows, cols = 7, 17
+    fw, fh = sheet_w // cols, sheet_h // rows
+    if fw <= 0 or fh <= 0:
+        return {}
+
+    def slice_row(r, count):
+        out = []
+        for c in range(min(count, cols)):
+            rect = pygame.Rect(c * fw, r * fh, fw, fh)
+            surf = pygame.Surface((fw, fh), pygame.SRCALPHA)
+            surf.blit(sheet, (0, 0), rect)
+            surf.lock()
+            for py in range(fh):
+                for px in range(fw):
+                    red, green, blue, alpha = surf.get_at((px, py))
+                    if alpha > 0 and red > 248 and green > 248 and blue > 248:
+                        surf.set_at((px, py), (red, green, blue, 0))
+            surf.unlock()
+            bbox = surf.get_bounding_rect()
+            if bbox.width > 0 and bbox.height > 0:
+                surf = surf.subsurface(bbox).copy()
+            out.append(scale_pixel_art(surf, scale_to, keep_aspect=True, min_height=int(HERO_REF_HEIGHT * 1.35)))
+        return out
+
+    anims = {
+        "idle": slice_row(0, 8),
+        "walk": slice_row(1, 8),
+        "attack": slice_row(2, 13),
+        "hurt": slice_row(5, 5),
+    }
+    return {k: v for k, v in anims.items() if v}
+
+
+def load_executioner_animations(base_dir, scale_to=(210, 202)):
+    """Load the 9 executioner PNGs cleanly, larger than the hero, with aspect preservation."""
+    assets_root = resolve_assets_root(base_dir)
+    exec_dir = os.path.join(assets_root, "monsters", "executioner")
+    if not os.path.isdir(exec_dir):
+        return {}
+
+    def load_one(name):
+        p = os.path.join(exec_dir, name)
+        if not os.path.isfile(p):
+            return None
+        try:
+            img = pygame.image.load(p).convert_alpha()
+            bbox = img.get_bounding_rect()
+            if bbox.width > 0 and bbox.height > 0:
+                img = img.subsurface(bbox).copy()
+            return scale_pixel_art(img, scale_to, keep_aspect=True, min_height=int(HERO_REF_HEIGHT * 1.42))
+        except pygame.error:
+            return None
+
+    idle_frames = [f for f in (load_one("idle.png"), load_one("idle2.png"), load_one("summonIdle.png")) if f]
+    attack_frames = [f for f in (load_one("attacking.png"), load_one("skill1.png"), load_one("summon.png")) if f]
+    hurt_frames = [f for f in (load_one("death.png"), load_one("summonDeath.png")) if f]
+
+    bank = {}
+    if idle_frames:
+        bank["idle"] = idle_frames
+        bank["walk"] = idle_frames
+    if attack_frames:
+        bank["attack"] = attack_frames
+    if hurt_frames:
+        bank["hurt"] = hurt_frames
+    return bank
+
+
+def load_extra_monsters(base_dir, goblin_fallback=None):
+    """Group real mythic PNGs into elemental/mythic/golem banks and load executioner."""
+    assets_root = resolve_assets_root(base_dir)
+    loaded = {}
+
+    exec_bank = load_executioner_animations(base_dir)
+    if exec_bank:
+        loaded["executioner"] = exec_bank
+
+    mythic_dir = os.path.join(assets_root, "monsters", "mythic")
+    if os.path.isdir(mythic_dir):
+        all_pngs = sorted(f for f in os.listdir(mythic_dir) if f.lower().endswith(".png"))
+        groups = {
+            "elemental": (("001_", "002_", "003_", "004_", "005_", "006_"), int(HERO_REF_HEIGHT * 1.15)),
+            "mythic": (("007_", "008_", "009_", "010_", "011_", "012_"), int(HERO_REF_HEIGHT * 1.22)),
+            "golem": (("013_", "014_", "015_", "016_", "017_", "018_"), int(HERO_REF_HEIGHT * 1.32)),
+        }
+        for kind, (prefixes, min_h) in groups.items():
+            matched = [os.path.join(mythic_dir, f) for f in all_pngs if f.startswith(prefixes)]
+            frames = []
+            for path in matched[:18]:
+                try:
+                    img = pygame.image.load(path).convert_alpha()
+                    bbox = img.get_bounding_rect()
+                    if bbox.width > 0 and bbox.height > 0:
+                        img = img.subsurface(bbox).copy()
+                    frames.append(scale_pixel_art(img, (170, 180), keep_aspect=True, min_height=min_h))
+                except pygame.error:
+                    pass
+            if frames:
+                loaded[kind] = {"idle": frames, "walk": frames, "attack": frames}
+
+    if goblin_fallback:
+        for kind in ("elemental", "mythic", "golem", "executioner"):
+            if kind not in loaded:
+                loaded[kind] = goblin_fallback
+
+    return loaded
+
+
+def load_vfx_effects(base_dir):
+    assets_root = resolve_assets_root(base_dir)
+    vfx_dir = os.path.join(assets_root, "vfx")
+    effects = {"hit": [], "big": []}
+
+    hit_folder = os.path.join(vfx_dir, "Effect_BloodImpact_1")
+    big_folder = os.path.join(vfx_dir, "Effect_BigHit_1")
+
+    effects["hit"] = load_folder_frames(hit_folder, scale_to=(96, 96), max_frames=16)
+    effects["big"] = load_folder_frames(big_folder, scale_to=(168, 168), max_frames=16)
+    return effects
+
+
+def load_sfx_bank(base_dir):
+    """Load the .ogg sound effects from assests/sfx into a mixer bank."""
+    assets_root = resolve_assets_root(base_dir)
+    sfx_dir = os.path.join(assets_root, "sfx")
+    bank = {}
+    if not os.path.isdir(sfx_dir):
+        return bank
+    try:
+        if not pygame.mixer.get_init():
+            pygame.mixer.init()
+    except pygame.error:
+        return bank
+
+    files = {
+        "attack_light": ("MossGoblin_Attack_01.ogg",),
+        "attack_heavy": ("MossGoblin_Attack_02.ogg", "MossGoblin_Special_01.ogg"),
+        "special": ("MossGoblin_Special_01.ogg", "MossGoblin_Special_02.ogg"),
+        "ultimate": ("MossGoblin_Special_02.ogg",),
+        "hurt": ("MossGoblin_Hurt.ogg", "MossGoblin_Stun.ogg"),
+        "death": ("MossGoblin_Death.ogg",),
+        "boss": ("MossGoblin_Jump.ogg",),
+        "hit": ("MossGoblin_Hurt.ogg",),
+    }
+    for key, candidates in files.items():
+        for fname in candidates:
+            full = os.path.join(sfx_dir, fname)
+            if os.path.isfile(full):
+                try:
+                    snd = pygame.mixer.Sound(full)
+                    snd.set_volume(0.45)
+                    bank[key] = snd
+                    break
+                except pygame.error:
+                    pass
+    return bank

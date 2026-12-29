@@ -1,0 +1,17 @@
+Fantasy Heroes & Monsters - Moss Goblin - License
+Copyright (c) SNTGames Studio - https://sntgames.com
+
+You MAY:
+  - use these assets in unlimited commercial and non-commercial games and apps, on any platform;
+  - modify, recolor, resize and combine them with other art;
+  - use them in trailers, screenshots and marketing for your game.
+
+You may NOT:
+  - resell, redistribute, sublicense or share the assets (original or modified) as assets, asset packs,
+    templates or sprite collections, free or paid;
+  - claim the original artwork as your own creation;
+  - use the assets to train or fine-tune AI models;
+  - use them in trademarks or logos.
+
+One purchase covers one developer or one studio team. No attribution is required, but it is appreciated.
+Questions and support: https://sntgames.com

@@ -1,0 +1,221 @@
+{
+  "frames": {
+    "Walk_009": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 588,
+        "h": 565
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 410,
+        "y": 98,
+        "w": 588,
+        "h": 565
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 112
+    },
+    "Walk_010": {
+      "frame": {
+        "x": 592,
+        "y": 2,
+        "w": 582,
+        "h": 562
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 416,
+        "y": 100,
+        "w": 582,
+        "h": 562
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 112
+    },
+    "Walk_011": {
+      "frame": {
+        "x": 1176,
+        "y": 2,
+        "w": 564,
+        "h": 572
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 434,
+        "y": 94,
+        "w": 564,
+        "h": 572
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 112
+    },
+    "Walk_012": {
+      "frame": {
+        "x": 2,
+        "y": 576,
+        "w": 590,
+        "h": 580
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 408,
+        "y": 84,
+        "w": 590,
+        "h": 580
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 112
+    },
+    "Walk_013": {
+      "frame": {
+        "x": 594,
+        "y": 576,
+        "w": 610,
+        "h": 582
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 388,
+        "y": 78,
+        "w": 610,
+        "h": 582
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 112
+    },
+    "Walk_014": {
+      "frame": {
+        "x": 1206,
+        "y": 576,
+        "w": 634,
+        "h": 582
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 366,
+        "y": 76,
+        "w": 634,
+        "h": 582
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 112
+    },
+    "Walk_015": {
+      "frame": {
+        "x": 2,
+        "y": 1160,
+        "w": 654,
+        "h": 577
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 346,
+        "y": 81,
+        "w": 654,
+        "h": 577
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 112
+    }
+  },
+  "animations": {
+    "Walk": [
+      "Walk_000",
+      "Walk_001",
+      "Walk_002",
+      "Walk_003",
+      "Walk_004",
+      "Walk_005",
+      "Walk_006",
+      "Walk_007",
+      "Walk_008",
+      "Walk_009",
+      "Walk_010",
+      "Walk_011",
+      "Walk_012",
+      "Walk_013",
+      "Walk_014",
+      "Walk_015"
+    ]
+  },
+  "meta": {
+    "app": "animation_tool/sprite_sheet_exporter.py",
+    "version": "1.1",
+    "image": "MossGoblin_Walk_sheet_1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1844,
+      "h": 1740
+    },
+    "scale": "1",
+    "fps": 8.93,
+    "loop": true,
+    "pivot_px": [
+      648.0,
+      655.99
+    ],
+    "sfx": "MossGoblin_Walk.ogg",
+    "sfx_offset_ms": 0.0,
+    "related_multi_packs": [
+      "MossGoblin_Walk_sheet.json"
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "frames": {
+    "Jump_000": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 330,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 177,
+        "y": 38,
+        "w": 330,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Jump_001": {
+      "frame": {
+        "x": 334,
+        "y": 2,
+        "w": 344,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 177,
+        "y": 93,
+        "w": 344,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Jump_002": {
+      "frame": {
+        "x": 2,
+        "y": 295,
+        "w": 311,
+        "h": 295
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 198,
+        "y": 21,
+        "w": 311,
+        "h": 295
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Jump_003": {
+      "frame": {
+        "x": 315,
+        "y": 295,
+        "w": 279,
+        "h": 277
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 216,
+        "y": 3,
+        "w": 279,
+        "h": 277
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Jump_004": {
+      "frame": {
+        "x": 596,
+        "y": 295,
+        "w": 277,
+        "h": 290
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 217,
+        "y": 24,
+        "w": 277,
+        "h": 290
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Jump_005": {
+      "frame": {
+        "x": 2,
+        "y": 592,
+        "w": 333,
+        "h": 225
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 190,
+        "y": 104,
+        "w": 333,
+        "h": 225
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Jump_006": {
+      "frame": {
+        "x": 337,
+        "y": 592,
+        "w": 353,
+        "h": 228
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 174,
+        "y": 101,
+        "w": 353,
+        "h": 228
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    },
+    "Jump_007": {
+      "frame": {
+        "x": 2,
+        "y": 822,
+        "w": 337,
+        "h": 281
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 48,
+        "w": 337,
+        "h": 281
+      },
+      "sourceSize": {
+        "w": 642,
+        "h": 360
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 125
+    }
+  },
+  "animations": {
+    "Jump": [
+      "Jump_000",
+      "Jump_001",
+      "Jump_002",
+      "Jump_003",
+      "Jump_004",
+      "Jump_005",
+      "Jump_006",
+      "Jump_007"
+    ]
+  },
+  "meta": {
+    "app": "animation_tool/sprite_sheet_exporter.py",
+    "version": "1.1",
+    "image": "MossGoblin_Jump_sheet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 876,
+      "h": 1108
+    },
+    "scale": "1",
+    "fps": 8.0,
+    "loop": false,
+    "pivot_px": [
+      321.0,
+      328.0
+    ],
+    "sfx": "MossGoblin_Jump.ogg",
+    "sfx_offset_ms": 0.0,
+    "related_multi_packs": []
+  }
+}

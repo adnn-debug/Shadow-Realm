@@ -1,0 +1,1604 @@
+{
+  "id": "M01",
+  "name": "Moss Goblin",
+  "asset_name": "MossGoblin",
+  "role": "monster",
+  "body": "biped",
+  "description": "small olive goblin, pointed ears, patched brown vest, chipped spear",
+  "cell": [
+    1296,
+    720
+  ],
+  "pivot_px": [
+    648.0,
+    656.008
+  ],
+  "pivot_uv_top_left": [
+    0.5,
+    0.9111
+  ],
+  "pivot_uv_bottom_left": [
+    0.5,
+    0.0889
+  ],
+  "facing": "right",
+  "clips": [
+    {
+      "clip": "Idle",
+      "frames": 16,
+      "fps": 7.11,
+      "loop": true,
+      "frame_files": "Frames/Idle/MossGoblin_Idle_###.png",
+      "sheets": [
+        "SpriteSheets/MossGoblin_Idle_sheet.png",
+        "SpriteSheets/MossGoblin_Idle_sheet_1.png",
+        "SpriteSheets/MossGoblin_Idle_sheet_2.png"
+      ],
+      "texturepacker_json": [
+        "SpriteSheets/MossGoblin_Idle_sheet.json",
+        "SpriteSheets/MossGoblin_Idle_sheet_1.json",
+        "SpriteSheets/MossGoblin_Idle_sheet_2.json"
+      ],
+      "cocos_plist": [
+        "SpriteSheets/MossGoblin_Idle_sheet.plist",
+        "SpriteSheets/MossGoblin_Idle_sheet_1.plist",
+        "SpriteSheets/MossGoblin_Idle_sheet_2.plist"
+      ],
+      "sfx": "SFX/MossGoblin_Idle.ogg",
+      "sfx_offset_ms": 0.0,
+      "frame_rects": [
+        {
+          "page": 0,
+          "x": 2,
+          "y": 2,
+          "w": 670,
+          "h": 580,
+          "offset_x": 350,
+          "offset_y": 80
+        },
+        {
+          "page": 0,
+          "x": 674,
+          "y": 2,
+          "w": 676,
+          "h": 582,
+          "offset_x": 344,
+          "offset_y": 78
+        },
+        {
+          "page": 0,
+          "x": 1352,
+          "y": 2,
+          "w": 680,
+          "h": 588,
+          "offset_x": 340,
+          "offset_y": 72
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 592,
+          "w": 688,
+          "h": 594,
+          "offset_x": 334,
+          "offset_y": 66
+        },
+        {
+          "page": 0,
+          "x": 692,
+          "y": 592,
+          "w": 692,
+          "h": 601,
+          "offset_x": 328,
+          "offset_y": 59
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 1195,
+          "w": 694,
+          "h": 606,
+          "offset_x": 326,
+          "offset_y": 54
+        },
+        {
+          "page": 0,
+          "x": 698,
+          "y": 1195,
+          "w": 698,
+          "h": 612,
+          "offset_x": 322,
+          "offset_y": 48
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 2,
+          "w": 700,
+          "h": 616,
+          "offset_x": 320,
+          "offset_y": 44
+        },
+        {
+          "page": 1,
+          "x": 704,
+          "y": 2,
+          "w": 700,
+          "h": 614,
+          "offset_x": 320,
+          "offset_y": 46
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 620,
+          "w": 702,
+          "h": 612,
+          "offset_x": 320,
+          "offset_y": 48
+        },
+        {
+          "page": 1,
+          "x": 706,
+          "y": 620,
+          "w": 701,
+          "h": 608,
+          "offset_x": 321,
+          "offset_y": 52
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 1234,
+          "w": 701,
+          "h": 598,
+          "offset_x": 323,
+          "offset_y": 62
+        },
+        {
+          "page": 1,
+          "x": 705,
+          "y": 1234,
+          "w": 698,
+          "h": 592,
+          "offset_x": 326,
+          "offset_y": 68
+        },
+        {
+          "page": 2,
+          "x": 2,
+          "y": 2,
+          "w": 698,
+          "h": 586,
+          "offset_x": 328,
+          "offset_y": 74
+        },
+        {
+          "page": 2,
+          "x": 702,
+          "y": 2,
+          "w": 694,
+          "h": 578,
+          "offset_x": 332,
+          "offset_y": 82
+        },
+        {
+          "page": 2,
+          "x": 2,
+          "y": 590,
+          "w": 690,
+          "h": 576,
+          "offset_x": 336,
+          "offset_y": 84
+        }
+      ]
+    },
+    {
+      "clip": "Walk",
+      "frames": 16,
+      "fps": 8.93,
+      "loop": true,
+      "frame_files": "Frames/Walk/MossGoblin_Walk_###.png",
+      "sheets": [
+        "SpriteSheets/MossGoblin_Walk_sheet.png",
+        "SpriteSheets/MossGoblin_Walk_sheet_1.png"
+      ],
+      "texturepacker_json": [
+        "SpriteSheets/MossGoblin_Walk_sheet.json",
+        "SpriteSheets/MossGoblin_Walk_sheet_1.json"
+      ],
+      "cocos_plist": [
+        "SpriteSheets/MossGoblin_Walk_sheet.plist",
+        "SpriteSheets/MossGoblin_Walk_sheet_1.plist"
+      ],
+      "sfx": "SFX/MossGoblin_Walk.ogg",
+      "sfx_offset_ms": 0.0,
+      "frame_rects": [
+        {
+          "page": 0,
+          "x": 2,
+          "y": 2,
+          "w": 678,
+          "h": 568,
+          "offset_x": 332,
+          "offset_y": 90
+        },
+        {
+          "page": 0,
+          "x": 682,
+          "y": 2,
+          "w": 682,
+          "h": 560,
+          "offset_x": 328,
+          "offset_y": 96
+        },
+        {
+          "page": 0,
+          "x": 1366,
+          "y": 2,
+          "w": 680,
+          "h": 552,
+          "offset_x": 332,
+          "offset_y": 98
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 572,
+          "w": 664,
+          "h": 558,
+          "offset_x": 352,
+          "offset_y": 90
+        },
+        {
+          "page": 0,
+          "x": 668,
+          "y": 572,
+          "w": 648,
+          "h": 566,
+          "offset_x": 368,
+          "offset_y": 82
+        },
+        {
+          "page": 0,
+          "x": 1318,
+          "y": 572,
+          "w": 618,
+          "h": 576,
+          "offset_x": 396,
+          "offset_y": 72
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 1150,
+          "w": 587,
+          "h": 580,
+          "offset_x": 421,
+          "offset_y": 68
+        },
+        {
+          "page": 0,
+          "x": 591,
+          "y": 1150,
+          "w": 570,
+          "h": 576,
+          "offset_x": 436,
+          "offset_y": 72
+        },
+        {
+          "page": 0,
+          "x": 1163,
+          "y": 1150,
+          "w": 582,
+          "h": 570,
+          "offset_x": 418,
+          "offset_y": 80
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 2,
+          "w": 588,
+          "h": 565,
+          "offset_x": 410,
+          "offset_y": 98
+        },
+        {
+          "page": 1,
+          "x": 592,
+          "y": 2,
+          "w": 582,
+          "h": 562,
+          "offset_x": 416,
+          "offset_y": 100
+        },
+        {
+          "page": 1,
+          "x": 1176,
+          "y": 2,
+          "w": 564,
+          "h": 572,
+          "offset_x": 434,
+          "offset_y": 94
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 576,
+          "w": 590,
+          "h": 580,
+          "offset_x": 408,
+          "offset_y": 84
+        },
+        {
+          "page": 1,
+          "x": 594,
+          "y": 576,
+          "w": 610,
+          "h": 582,
+          "offset_x": 388,
+          "offset_y": 78
+        },
+        {
+          "page": 1,
+          "x": 1206,
+          "y": 576,
+          "w": 634,
+          "h": 582,
+          "offset_x": 366,
+          "offset_y": 76
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 1160,
+          "w": 654,
+          "h": 577,
+          "offset_x": 346,
+          "offset_y": 81
+        }
+      ]
+    },
+    {
+      "clip": "Run",
+      "frames": 8,
+      "fps": 12.8,
+      "loop": true,
+      "frame_files": "Frames/Run/MossGoblin_Run_###.png",
+      "sheets": [
+        "SpriteSheets/MossGoblin_Run_sheet.png",
+        "SpriteSheets/MossGoblin_Run_sheet_1.png"
+      ],
+      "texturepacker_json": [
+        "SpriteSheets/MossGoblin_Run_sheet.json",
+        "SpriteSheets/MossGoblin_Run_sheet_1.json"
+      ],
+      "cocos_plist": [
+        "SpriteSheets/MossGoblin_Run_sheet.plist",
+        "SpriteSheets/MossGoblin_Run_sheet_1.plist"
+      ],
+      "sfx": "SFX/MossGoblin_Run.ogg",
+      "sfx_offset_ms": 0.0,
+      "frame_rects": [
+        {
+          "page": 0,
+          "x": 2,
+          "y": 2,
+          "w": 680,
+          "h": 540,
+          "offset_x": 338,
+          "offset_y": 112
+        },
+        {
+          "page": 0,
+          "x": 684,
+          "y": 2,
+          "w": 666,
+          "h": 544,
+          "offset_x": 362,
+          "offset_y": 112
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 548,
+          "w": 614,
+          "h": 524,
+          "offset_x": 432,
+          "offset_y": 132
+        },
+        {
+          "page": 0,
+          "x": 618,
+          "y": 548,
+          "w": 670,
+          "h": 546,
+          "offset_x": 390,
+          "offset_y": 110
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 1096,
+          "w": 720,
+          "h": 544,
+          "offset_x": 344,
+          "offset_y": 110
+        },
+        {
+          "page": 0,
+          "x": 724,
+          "y": 1096,
+          "w": 662,
+          "h": 552,
+          "offset_x": 398,
+          "offset_y": 116
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 2,
+          "w": 618,
+          "h": 544,
+          "offset_x": 436,
+          "offset_y": 128
+        },
+        {
+          "page": 1,
+          "x": 622,
+          "y": 2,
+          "w": 678,
+          "h": 554,
+          "offset_x": 360,
+          "offset_y": 106
+        }
+      ]
+    },
+    {
+      "clip": "Jump",
+      "frames": 12,
+      "fps": 12.0,
+      "loop": false,
+      "frame_files": "Frames/Jump/MossGoblin_Jump_###.png",
+      "sheets": [
+        "SpriteSheets/MossGoblin_Jump_sheet.png",
+        "SpriteSheets/MossGoblin_Jump_sheet_1.png"
+      ],
+      "texturepacker_json": [
+        "SpriteSheets/MossGoblin_Jump_sheet.json",
+        "SpriteSheets/MossGoblin_Jump_sheet_1.json"
+      ],
+      "cocos_plist": [
+        "SpriteSheets/MossGoblin_Jump_sheet.plist",
+        "SpriteSheets/MossGoblin_Jump_sheet_1.plist"
+      ],
+      "sfx": "SFX/MossGoblin_Jump.ogg",
+      "sfx_offset_ms": 0.0,
+      "frame_rects": [
+        {
+          "page": 0,
+          "x": 2,
+          "y": 2,
+          "w": 660,
+          "h": 581,
+          "offset_x": 360,
+          "offset_y": 76
+        },
+        {
+          "page": 0,
+          "x": 664,
+          "y": 2,
+          "w": 674,
+          "h": 554,
+          "offset_x": 360,
+          "offset_y": 103
+        },
+        {
+          "page": 0,
+          "x": 1340,
+          "y": 2,
+          "w": 688,
+          "h": 465,
+          "offset_x": 360,
+          "offset_y": 192
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 585,
+          "w": 622,
+          "h": 590,
+          "offset_x": 402,
+          "offset_y": 42
+        },
+        {
+          "page": 0,
+          "x": 626,
+          "y": 585,
+          "w": 566,
+          "h": 556,
+          "offset_x": 432,
+          "offset_y": 8
+        },
+        {
+          "page": 0,
+          "x": 1194,
+          "y": 585,
+          "w": 558,
+          "h": 554,
+          "offset_x": 438,
+          "offset_y": 8
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 1177,
+          "w": 556,
+          "h": 574,
+          "offset_x": 439,
+          "offset_y": 26
+        },
+        {
+          "page": 0,
+          "x": 560,
+          "y": 1177,
+          "w": 584,
+          "h": 520,
+          "offset_x": 426,
+          "offset_y": 137
+        },
+        {
+          "page": 0,
+          "x": 1146,
+          "y": 1177,
+          "w": 666,
+          "h": 450,
+          "offset_x": 386,
+          "offset_y": 208
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 2,
+          "w": 706,
+          "h": 443,
+          "offset_x": 354,
+          "offset_y": 214
+        },
+        {
+          "page": 1,
+          "x": 710,
+          "y": 2,
+          "w": 696,
+          "h": 495,
+          "offset_x": 354,
+          "offset_y": 162
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 499,
+          "w": 674,
+          "h": 561,
+          "offset_x": 356,
+          "offset_y": 96
+        }
+      ]
+    },
+    {
+      "clip": "Attack_01",
+      "frames": 12,
+      "fps": 12.0,
+      "loop": false,
+      "frame_files": "Frames/Attack_01/MossGoblin_Attack_01_###.png",
+      "sheets": [
+        "SpriteSheets/MossGoblin_Attack_01_sheet.png",
+        "SpriteSheets/MossGoblin_Attack_01_sheet_1.png"
+      ],
+      "texturepacker_json": [
+        "SpriteSheets/MossGoblin_Attack_01_sheet.json",
+        "SpriteSheets/MossGoblin_Attack_01_sheet_1.json"
+      ],
+      "cocos_plist": [
+        "SpriteSheets/MossGoblin_Attack_01_sheet.plist",
+        "SpriteSheets/MossGoblin_Attack_01_sheet_1.plist"
+      ],
+      "sfx": "SFX/MossGoblin_Attack_01.ogg",
+      "sfx_offset_ms": 0.0,
+      "frame_rects": [
+        {
+          "page": 0,
+          "x": 2,
+          "y": 2,
+          "w": 660,
+          "h": 582,
+          "offset_x": 360,
+          "offset_y": 78
+        },
+        {
+          "page": 0,
+          "x": 664,
+          "y": 2,
+          "w": 875,
+          "h": 544,
+          "offset_x": 338,
+          "offset_y": 116
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 586,
+          "w": 716,
+          "h": 495,
+          "offset_x": 324,
+          "offset_y": 164
+        },
+        {
+          "page": 0,
+          "x": 720,
+          "y": 586,
+          "w": 732,
+          "h": 506,
+          "offset_x": 260,
+          "offset_y": 154
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 1094,
+          "w": 820,
+          "h": 514,
+          "offset_x": 324,
+          "offset_y": 146
+        },
+        {
+          "page": 0,
+          "x": 824,
+          "y": 1094,
+          "w": 866,
+          "h": 510,
+          "offset_x": 316,
+          "offset_y": 150
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 2,
+          "w": 866,
+          "h": 511,
+          "offset_x": 316,
+          "offset_y": 149
+        },
+        {
+          "page": 1,
+          "x": 870,
+          "y": 2,
+          "w": 864,
+          "h": 514,
+          "offset_x": 314,
+          "offset_y": 146
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 518,
+          "w": 844,
+          "h": 517,
+          "offset_x": 336,
+          "offset_y": 142
+        },
+        {
+          "page": 1,
+          "x": 848,
+          "y": 518,
+          "w": 739,
+          "h": 540,
+          "offset_x": 422,
+          "offset_y": 118
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 1060,
+          "w": 699,
+          "h": 570,
+          "offset_x": 385,
+          "offset_y": 91
+        },
+        {
+          "page": 1,
+          "x": 703,
+          "y": 1060,
+          "w": 660,
+          "h": 583,
+          "offset_x": 360,
+          "offset_y": 78
+        }
+      ]
+    },
+    {
+      "clip": "Attack_02",
+      "frames": 12,
+      "fps": 12.0,
+      "loop": false,
+      "frame_files": "Frames/Attack_02/MossGoblin_Attack_02_###.png",
+      "sheets": [
+        "SpriteSheets/MossGoblin_Attack_02_sheet.png",
+        "SpriteSheets/MossGoblin_Attack_02_sheet_1.png"
+      ],
+      "texturepacker_json": [
+        "SpriteSheets/MossGoblin_Attack_02_sheet.json",
+        "SpriteSheets/MossGoblin_Attack_02_sheet_1.json"
+      ],
+      "cocos_plist": [
+        "SpriteSheets/MossGoblin_Attack_02_sheet.plist",
+        "SpriteSheets/MossGoblin_Attack_02_sheet_1.plist"
+      ],
+      "sfx": "SFX/MossGoblin_Attack_02.ogg",
+      "sfx_offset_ms": 0.0,
+      "frame_rects": [
+        {
+          "page": 0,
+          "x": 2,
+          "y": 2,
+          "w": 876,
+          "h": 578,
+          "offset_x": 364,
+          "offset_y": 82
+        },
+        {
+          "page": 0,
+          "x": 880,
+          "y": 2,
+          "w": 638,
+          "h": 528,
+          "offset_x": 384,
+          "offset_y": 132
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 582,
+          "w": 708,
+          "h": 536,
+          "offset_x": 340,
+          "offset_y": 122
+        },
+        {
+          "page": 0,
+          "x": 712,
+          "y": 582,
+          "w": 937,
+          "h": 566,
+          "offset_x": 351,
+          "offset_y": 80
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 1150,
+          "w": 887,
+          "h": 523,
+          "offset_x": 320,
+          "offset_y": 77
+        },
+        {
+          "page": 0,
+          "x": 891,
+          "y": 1150,
+          "w": 903,
+          "h": 498,
+          "offset_x": 309,
+          "offset_y": 75
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 2,
+          "w": 898,
+          "h": 495,
+          "offset_x": 312,
+          "offset_y": 77
+        },
+        {
+          "page": 1,
+          "x": 902,
+          "y": 2,
+          "w": 766,
+          "h": 524,
+          "offset_x": 406,
+          "offset_y": 118
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 528,
+          "w": 744,
+          "h": 518,
+          "offset_x": 328,
+          "offset_y": 142
+        },
+        {
+          "page": 1,
+          "x": 748,
+          "y": 528,
+          "w": 728,
+          "h": 524,
+          "offset_x": 304,
+          "offset_y": 136
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 1054,
+          "w": 692,
+          "h": 562,
+          "offset_x": 338,
+          "offset_y": 98
+        },
+        {
+          "page": 1,
+          "x": 696,
+          "y": 1054,
+          "w": 659,
+          "h": 580,
+          "offset_x": 360,
+          "offset_y": 80
+        }
+      ]
+    },
+    {
+      "clip": "Special",
+      "frames": 16,
+      "fps": 10.667,
+      "loop": false,
+      "frame_files": "Frames/Special/MossGoblin_Special_###.png",
+      "sheets": [
+        "SpriteSheets/MossGoblin_Special_sheet.png",
+        "SpriteSheets/MossGoblin_Special_sheet_1.png",
+        "SpriteSheets/MossGoblin_Special_sheet_2.png"
+      ],
+      "texturepacker_json": [
+        "SpriteSheets/MossGoblin_Special_sheet.json",
+        "SpriteSheets/MossGoblin_Special_sheet_1.json",
+        "SpriteSheets/MossGoblin_Special_sheet_2.json"
+      ],
+      "cocos_plist": [
+        "SpriteSheets/MossGoblin_Special_sheet.plist",
+        "SpriteSheets/MossGoblin_Special_sheet_1.plist",
+        "SpriteSheets/MossGoblin_Special_sheet_2.plist"
+      ],
+      "sfx": "SFX/MossGoblin_Special.ogg",
+      "sfx_offset_ms": 0.0,
+      "frame_rects": [
+        {
+          "page": 0,
+          "x": 2,
+          "y": 2,
+          "w": 880,
+          "h": 581,
+          "offset_x": 360,
+          "offset_y": 76
+        },
+        {
+          "page": 0,
+          "x": 884,
+          "y": 2,
+          "w": 634,
+          "h": 543,
+          "offset_x": 386,
+          "offset_y": 114
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 585,
+          "w": 608,
+          "h": 501,
+          "offset_x": 408,
+          "offset_y": 156
+        },
+        {
+          "page": 0,
+          "x": 612,
+          "y": 585,
+          "w": 606,
+          "h": 588,
+          "offset_x": 410,
+          "offset_y": 68
+        },
+        {
+          "page": 0,
+          "x": 1220,
+          "y": 585,
+          "w": 696,
+          "h": 628,
+          "offset_x": 402,
+          "offset_y": 20
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 1215,
+          "w": 832,
+          "h": 566,
+          "offset_x": 368,
+          "offset_y": 24
+        },
+        {
+          "page": 0,
+          "x": 836,
+          "y": 1215,
+          "w": 834,
+          "h": 550,
+          "offset_x": 366,
+          "offset_y": 26
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 2,
+          "w": 838,
+          "h": 542,
+          "offset_x": 364,
+          "offset_y": 30
+        },
+        {
+          "page": 1,
+          "x": 842,
+          "y": 2,
+          "w": 831,
+          "h": 548,
+          "offset_x": 370,
+          "offset_y": 36
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 552,
+          "w": 801,
+          "h": 562,
+          "offset_x": 400,
+          "offset_y": 72
+        },
+        {
+          "page": 1,
+          "x": 805,
+          "y": 552,
+          "w": 777,
+          "h": 512,
+          "offset_x": 426,
+          "offset_y": 144
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 1116,
+          "w": 734,
+          "h": 494,
+          "offset_x": 360,
+          "offset_y": 162
+        },
+        {
+          "page": 1,
+          "x": 738,
+          "y": 1116,
+          "w": 814,
+          "h": 518,
+          "offset_x": 258,
+          "offset_y": 138
+        },
+        {
+          "page": 2,
+          "x": 2,
+          "y": 2,
+          "w": 694,
+          "h": 554,
+          "offset_x": 354,
+          "offset_y": 102
+        },
+        {
+          "page": 2,
+          "x": 698,
+          "y": 2,
+          "w": 674,
+          "h": 572,
+          "offset_x": 358,
+          "offset_y": 84
+        },
+        {
+          "page": 2,
+          "x": 1374,
+          "y": 2,
+          "w": 660,
+          "h": 580,
+          "offset_x": 360,
+          "offset_y": 76
+        }
+      ]
+    },
+    {
+      "clip": "Special_02",
+      "frames": 16,
+      "fps": 10.667,
+      "loop": false,
+      "frame_files": "Frames/Special_02/MossGoblin_Special_02_###.png",
+      "sheets": [
+        "SpriteSheets/MossGoblin_Special_02_sheet.png",
+        "SpriteSheets/MossGoblin_Special_02_sheet_1.png",
+        "SpriteSheets/MossGoblin_Special_02_sheet_2.png"
+      ],
+      "texturepacker_json": [
+        "SpriteSheets/MossGoblin_Special_02_sheet.json",
+        "SpriteSheets/MossGoblin_Special_02_sheet_1.json",
+        "SpriteSheets/MossGoblin_Special_02_sheet_2.json"
+      ],
+      "cocos_plist": [
+        "SpriteSheets/MossGoblin_Special_02_sheet.plist",
+        "SpriteSheets/MossGoblin_Special_02_sheet_1.plist",
+        "SpriteSheets/MossGoblin_Special_02_sheet_2.plist"
+      ],
+      "sfx": "SFX/MossGoblin_Special_02.ogg",
+      "sfx_offset_ms": 0.0,
+      "frame_rects": [
+        {
+          "page": 0,
+          "x": 2,
+          "y": 2,
+          "w": 657,
+          "h": 576,
+          "offset_x": 366,
+          "offset_y": 82
+        },
+        {
+          "page": 0,
+          "x": 661,
+          "y": 2,
+          "w": 684,
+          "h": 564,
+          "offset_x": 320,
+          "offset_y": 94
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 580,
+          "w": 764,
+          "h": 528,
+          "offset_x": 230,
+          "offset_y": 128
+        },
+        {
+          "page": 0,
+          "x": 768,
+          "y": 580,
+          "w": 784,
+          "h": 524,
+          "offset_x": 216,
+          "offset_y": 132
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 1110,
+          "w": 750,
+          "h": 522,
+          "offset_x": 284,
+          "offset_y": 134
+        },
+        {
+          "page": 0,
+          "x": 754,
+          "y": 1110,
+          "w": 864,
+          "h": 527,
+          "offset_x": 280,
+          "offset_y": 130
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 2,
+          "w": 994,
+          "h": 525,
+          "offset_x": 280,
+          "offset_y": 132
+        },
+        {
+          "page": 1,
+          "x": 998,
+          "y": 2,
+          "w": 1003,
+          "h": 523,
+          "offset_x": 279,
+          "offset_y": 134
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 529,
+          "w": 1004,
+          "h": 523,
+          "offset_x": 278,
+          "offset_y": 134
+        },
+        {
+          "page": 1,
+          "x": 1008,
+          "y": 529,
+          "w": 1004,
+          "h": 523,
+          "offset_x": 278,
+          "offset_y": 134
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 1054,
+          "w": 1003,
+          "h": 524,
+          "offset_x": 279,
+          "offset_y": 132
+        },
+        {
+          "page": 1,
+          "x": 1007,
+          "y": 1054,
+          "w": 994,
+          "h": 540,
+          "offset_x": 282,
+          "offset_y": 116
+        },
+        {
+          "page": 2,
+          "x": 2,
+          "y": 2,
+          "w": 982,
+          "h": 558,
+          "offset_x": 300,
+          "offset_y": 100
+        },
+        {
+          "page": 2,
+          "x": 986,
+          "y": 2,
+          "w": 869,
+          "h": 624,
+          "offset_x": 147,
+          "offset_y": 86
+        },
+        {
+          "page": 2,
+          "x": 2,
+          "y": 628,
+          "w": 664,
+          "h": 584,
+          "offset_x": 356,
+          "offset_y": 74
+        },
+        {
+          "page": 2,
+          "x": 668,
+          "y": 628,
+          "w": 660,
+          "h": 584,
+          "offset_x": 360,
+          "offset_y": 74
+        }
+      ]
+    },
+    {
+      "clip": "Hurt",
+      "frames": 6,
+      "fps": 12.0,
+      "loop": false,
+      "frame_files": "Frames/Hurt/MossGoblin_Hurt_###.png",
+      "sheets": [
+        "SpriteSheets/MossGoblin_Hurt_sheet.png"
+      ],
+      "texturepacker_json": [
+        "SpriteSheets/MossGoblin_Hurt_sheet.json"
+      ],
+      "cocos_plist": [
+        "SpriteSheets/MossGoblin_Hurt_sheet.plist"
+      ],
+      "sfx": "SFX/MossGoblin_Hurt.ogg",
+      "sfx_offset_ms": 0.0,
+      "frame_rects": [
+        {
+          "page": 0,
+          "x": 2,
+          "y": 2,
+          "w": 666,
+          "h": 578,
+          "offset_x": 356,
+          "offset_y": 82
+        },
+        {
+          "page": 0,
+          "x": 670,
+          "y": 2,
+          "w": 652,
+          "h": 578,
+          "offset_x": 366,
+          "offset_y": 82
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 582,
+          "w": 620,
+          "h": 568,
+          "offset_x": 350,
+          "offset_y": 92
+        },
+        {
+          "page": 0,
+          "x": 624,
+          "y": 582,
+          "w": 666,
+          "h": 548,
+          "offset_x": 302,
+          "offset_y": 112
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 1152,
+          "w": 700,
+          "h": 544,
+          "offset_x": 264,
+          "offset_y": 116
+        },
+        {
+          "page": 0,
+          "x": 704,
+          "y": 1152,
+          "w": 702,
+          "h": 542,
+          "offset_x": 262,
+          "offset_y": 118
+        }
+      ]
+    },
+    {
+      "clip": "Stun",
+      "frames": 16,
+      "fps": 7.11,
+      "loop": true,
+      "frame_files": "Frames/Stun/MossGoblin_Stun_###.png",
+      "sheets": [
+        "SpriteSheets/MossGoblin_Stun_sheet.png",
+        "SpriteSheets/MossGoblin_Stun_sheet_1.png",
+        "SpriteSheets/MossGoblin_Stun_sheet_2.png"
+      ],
+      "texturepacker_json": [
+        "SpriteSheets/MossGoblin_Stun_sheet.json",
+        "SpriteSheets/MossGoblin_Stun_sheet_1.json",
+        "SpriteSheets/MossGoblin_Stun_sheet_2.json"
+      ],
+      "cocos_plist": [
+        "SpriteSheets/MossGoblin_Stun_sheet.plist",
+        "SpriteSheets/MossGoblin_Stun_sheet_1.plist",
+        "SpriteSheets/MossGoblin_Stun_sheet_2.plist"
+      ],
+      "sfx": "SFX/MossGoblin_Stun.ogg",
+      "sfx_offset_ms": 0.0,
+      "frame_rects": [
+        {
+          "page": 0,
+          "x": 2,
+          "y": 2,
+          "w": 860,
+          "h": 644,
+          "offset_x": 354,
+          "offset_y": 14
+        },
+        {
+          "page": 0,
+          "x": 864,
+          "y": 2,
+          "w": 692,
+          "h": 644,
+          "offset_x": 346,
+          "offset_y": 14
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 648,
+          "w": 712,
+          "h": 640,
+          "offset_x": 338,
+          "offset_y": 18
+        },
+        {
+          "page": 0,
+          "x": 716,
+          "y": 648,
+          "w": 726,
+          "h": 624,
+          "offset_x": 328,
+          "offset_y": 32
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 1290,
+          "w": 726,
+          "h": 636,
+          "offset_x": 330,
+          "offset_y": 20
+        },
+        {
+          "page": 0,
+          "x": 730,
+          "y": 1290,
+          "w": 724,
+          "h": 633,
+          "offset_x": 338,
+          "offset_y": 13
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 2,
+          "w": 716,
+          "h": 630,
+          "offset_x": 356,
+          "offset_y": 16
+        },
+        {
+          "page": 1,
+          "x": 720,
+          "y": 2,
+          "w": 698,
+          "h": 647,
+          "offset_x": 372,
+          "offset_y": 13
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 651,
+          "w": 668,
+          "h": 640,
+          "offset_x": 394,
+          "offset_y": 18
+        },
+        {
+          "page": 1,
+          "x": 672,
+          "y": 651,
+          "w": 684,
+          "h": 624,
+          "offset_x": 388,
+          "offset_y": 34
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 1293,
+          "w": 708,
+          "h": 606,
+          "offset_x": 372,
+          "offset_y": 52
+        },
+        {
+          "page": 1,
+          "x": 712,
+          "y": 1293,
+          "w": 724,
+          "h": 592,
+          "offset_x": 356,
+          "offset_y": 66
+        },
+        {
+          "page": 2,
+          "x": 2,
+          "y": 2,
+          "w": 724,
+          "h": 604,
+          "offset_x": 348,
+          "offset_y": 56
+        },
+        {
+          "page": 2,
+          "x": 728,
+          "y": 2,
+          "w": 925,
+          "h": 666,
+          "offset_x": 146,
+          "offset_y": 46
+        },
+        {
+          "page": 2,
+          "x": 2,
+          "y": 670,
+          "w": 716,
+          "h": 615,
+          "offset_x": 348,
+          "offset_y": 44
+        },
+        {
+          "page": 2,
+          "x": 720,
+          "y": 670,
+          "w": 700,
+          "h": 623,
+          "offset_x": 352,
+          "offset_y": 36
+        }
+      ]
+    },
+    {
+      "clip": "Death",
+      "frames": 16,
+      "fps": 10.667,
+      "loop": false,
+      "frame_files": "Frames/Death/MossGoblin_Death_###.png",
+      "sheets": [
+        "SpriteSheets/MossGoblin_Death_sheet.png",
+        "SpriteSheets/MossGoblin_Death_sheet_1.png"
+      ],
+      "texturepacker_json": [
+        "SpriteSheets/MossGoblin_Death_sheet.json",
+        "SpriteSheets/MossGoblin_Death_sheet_1.json"
+      ],
+      "cocos_plist": [
+        "SpriteSheets/MossGoblin_Death_sheet.plist",
+        "SpriteSheets/MossGoblin_Death_sheet_1.plist"
+      ],
+      "sfx": "SFX/MossGoblin_Death.ogg",
+      "sfx_offset_ms": 0.0,
+      "frame_rects": [
+        {
+          "page": 0,
+          "x": 2,
+          "y": 2,
+          "w": 880,
+          "h": 577,
+          "offset_x": 360,
+          "offset_y": 83
+        },
+        {
+          "page": 0,
+          "x": 884,
+          "y": 2,
+          "w": 622,
+          "h": 589,
+          "offset_x": 394,
+          "offset_y": 71
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 593,
+          "w": 580,
+          "h": 603,
+          "offset_x": 354,
+          "offset_y": 57
+        },
+        {
+          "page": 0,
+          "x": 584,
+          "y": 593,
+          "w": 552,
+          "h": 631,
+          "offset_x": 352,
+          "offset_y": 29
+        },
+        {
+          "page": 0,
+          "x": 1138,
+          "y": 593,
+          "w": 544,
+          "h": 625,
+          "offset_x": 367,
+          "offset_y": 35
+        },
+        {
+          "page": 0,
+          "x": 2,
+          "y": 1226,
+          "w": 562,
+          "h": 586,
+          "offset_x": 378,
+          "offset_y": 73
+        },
+        {
+          "page": 0,
+          "x": 566,
+          "y": 1226,
+          "w": 592,
+          "h": 571,
+          "offset_x": 392,
+          "offset_y": 89
+        },
+        {
+          "page": 0,
+          "x": 1160,
+          "y": 1226,
+          "w": 672,
+          "h": 532,
+          "offset_x": 400,
+          "offset_y": 128
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 2,
+          "w": 646,
+          "h": 486,
+          "offset_x": 428,
+          "offset_y": 176
+        },
+        {
+          "page": 1,
+          "x": 650,
+          "y": 2,
+          "w": 650,
+          "h": 478,
+          "offset_x": 394,
+          "offset_y": 189
+        },
+        {
+          "page": 1,
+          "x": 1302,
+          "y": 2,
+          "w": 657,
+          "h": 498,
+          "offset_x": 371,
+          "offset_y": 181
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 502,
+          "w": 654,
+          "h": 500,
+          "offset_x": 360,
+          "offset_y": 183
+        },
+        {
+          "page": 1,
+          "x": 658,
+          "y": 502,
+          "w": 654,
+          "h": 430,
+          "offset_x": 358,
+          "offset_y": 263
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 1004,
+          "w": 738,
+          "h": 350,
+          "offset_x": 272,
+          "offset_y": 347
+        },
+        {
+          "page": 1,
+          "x": 742,
+          "y": 1004,
+          "w": 720,
+          "h": 358,
+          "offset_x": 290,
+          "offset_y": 339
+        },
+        {
+          "page": 1,
+          "x": 2,
+          "y": 1364,
+          "w": 684,
+          "h": 350,
+          "offset_x": 326,
+          "offset_y": 345
+        }
+      ]
+    }
+  ],
+  "godot_sprite_frames": "SpriteSheets/MossGoblin_SpriteFrames.tres"
+}

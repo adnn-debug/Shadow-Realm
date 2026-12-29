@@ -1,0 +1,60 @@
+{
+  "player_name": "AS",
+  "gold": 966,
+  "potions": 3,
+  "highest_unlocked_level": 4,
+  "completed_levels": [
+    1,
+    2,
+    3
+  ],
+  "active_hero": "hero_1",
+  "total_kills": 36,
+  "heroes": {
+    "hero_1": {
+      "level": 4,
+      "weapon_lv": 1,
+      "armour_lv": 1
+    },
+    "hero_2": {
+      "level": 1,
+      "weapon_lv": 1,
+      "armour_lv": 1
+    },
+    "hero_3": {
+      "level": 1,
+      "weapon_lv": 1,
+      "armour_lv": 1
+    },
+    "hero_4": {
+      "level": 1,
+      "weapon_lv": 1,
+      "armour_lv": 1
+    },
+    "hero_5": {
+      "level": 1,
+      "weapon_lv": 1,
+      "armour_lv": 1
+    },
+    "hero_6": {
+      "level": 1,
+      "weapon_lv": 1,
+      "armour_lv": 1
+    },
+    "hero_7": {
+      "level": 1,
+      "weapon_lv": 1,
+      "armour_lv": 1
+    },
+    "hero_8": {
+      "level": 1,
+      "weapon_lv": 1,
+      "armour_lv": 1
+    },
+    "hero_9": {
+      "level": 1,
+      "weapon_lv": 1,
+      "armour_lv": 1
+    }
+  }
+}

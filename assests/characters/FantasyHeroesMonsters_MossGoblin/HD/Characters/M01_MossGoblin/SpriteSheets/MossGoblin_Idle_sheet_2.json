@@ -1,0 +1,122 @@
+{
+  "frames": {
+    "Idle_013": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 698,
+        "h": 586
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 328,
+        "y": 74,
+        "w": 698,
+        "h": 586
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 141
+    },
+    "Idle_014": {
+      "frame": {
+        "x": 702,
+        "y": 2,
+        "w": 694,
+        "h": 578
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 332,
+        "y": 82,
+        "w": 694,
+        "h": 578
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 141
+    },
+    "Idle_015": {
+      "frame": {
+        "x": 2,
+        "y": 590,
+        "w": 690,
+        "h": 576
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 336,
+        "y": 84,
+        "w": 690,
+        "h": 576
+      },
+      "sourceSize": {
+        "w": 1296,
+        "h": 720
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9111
+      },
+      "duration": 141
+    }
+  },
+  "animations": {
+    "Idle": [
+      "Idle_000",
+      "Idle_001",
+      "Idle_002",
+      "Idle_003",
+      "Idle_004",
+      "Idle_005",
+      "Idle_006",
+      "Idle_007",
+      "Idle_008",
+      "Idle_009",
+      "Idle_010",
+      "Idle_011",
+      "Idle_012",
+      "Idle_013",
+      "Idle_014",
+      "Idle_015"
+    ]
+  },
+  "meta": {
+    "app": "animation_tool/sprite_sheet_exporter.py",
+    "version": "1.1",
+    "image": "MossGoblin_Idle_sheet_2.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1400,
+      "h": 1168
+    },
+    "scale": "1",
+    "fps": 7.11,
+    "loop": true,
+    "pivot_px": [
+      648.0,
+      655.99
+    ],
+    "sfx": "MossGoblin_Idle.ogg",
+    "sfx_offset_ms": 0.0,
+    "related_multi_packs": [
+      "MossGoblin_Idle_sheet.json",
+      "MossGoblin_Idle_sheet_1.json"
+    ]
+  }
+}
